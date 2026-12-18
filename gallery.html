@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Horizon Notes - Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="container navbar">
+    <a href="index.html" class="site-title">Horizon Notes</a>
+    <button class="menu-toggle" onclick="toggleMenu()">Menu</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="gallery.html" class="active">Gallery</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </div>
+</header>
+
+<main class="container">
+  <section>
+    <h1 class="section-title">Photo Gallery</h1>
+    <p class="section-intro">Click any category button or type in the search box to find photos. Click a photo to open it bigger.</p>
+
+    <div class="gallery-controls">
+      <div class="filter-buttons">
+        <button class="filter-btn active" onclick="filterPhotos('all', this)">All</button>
+        <button class="filter-btn" onclick="filterPhotos('mountains', this)">Mountains</button>
+        <button class="filter-btn" onclick="filterPhotos('beaches', this)">Beaches</button>
+        <button class="filter-btn" onclick="filterPhotos('cities', this)">Cities</button>
+        <button class="filter-btn" onclick="filterPhotos('nature', this)">Nature</button>
+      </div>
+      <div class="search-box">
+        <input type="text" id="searchInput" onkeyup="updateGallery()" placeholder="Search photo...">
+      </div>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item" data-category="mountains" onclick="openLightbox(this)">
+        <div class="gallery-img-wrap"><img src="images/mountain-1.jpg" alt="Mountain peaks" loading="lazy"></div>
+        <div class="gallery-caption"><span class="gallery-category">Mountains</span><p>Snow on high mountain peaks and pine trees</p></div>
+      </div>
+
+      <div class="gallery-item" data-category="mountains" onclick="openLightbox(this)">
+        <div class="gallery-img-wrap"><img src="images/mountain-2.jpg" alt="Mountain road" loading="lazy"></div>
+        <div class="gallery-caption"><span class="gallery-category">Mountains</span><p>Curved road going through green hills</p></div>
+      </div>
+
+      <div class="gallery-item" data-category="mountains" onclick="openLightbox(this)">
+        <div class="gallery-img-wrap"><img src="images/mountain-3.jpg" alt="Mountain lake" loading="lazy"></div>
+        <div class="gallery-caption"><span class="gallery-category">Mountains</span><p>Blue lake between rocky mountains</p></div>
+      </div>
+
+      <div class="gallery-item" data-category="beaches" onclick="openLightbox(this)">
+        <div class="gallery-img-wrap"><img src="images/beach-1.jpg" alt="Sandy beach" loading="lazy"></div>
+        <div class="gallery-caption"><span class="gallery-category">Beaches</span><p>Ocean waves on a sandy beach at sunset</p></div>
+      </div>
+
+      <div class="gallery-item" data-category="beaches" onclick="openLightbox(this)">
+        <div class="gallery-img-wrap"><img src="images/beach-2.jpg" alt="Sea cliffs" loading="lazy"></div>
+        <div class="gallery-caption"><span class="gallery-category">Beaches</span><p>Rocky cliffs and a small wooden boat in the sea</p></div>
+      </div>
+
+      <div class="gallery-item" data-category="beaches" onclick="openLightbox(this)">
+        <div class="gallery-img-wrap"><img src="images/beach-3.jpg" alt="Palm beach" loading="lazy"></div>
+        <div class="gallery-caption"><span class="gallery-category">Beaches</span><p>Palm trees near clear shallow water</p></div>
+      </div>
+
+      <div class="gallery-item" data-category="cities" onclick="openLightbox(this)">
+        <div class="gallery-img-wrap"><img src="images/city-1.jpg" alt="Old city street" loading="lazy"></div>
+        <div class="gallery-caption"><span class="gallery-category">Cities</span><p>Old stone street with small cafes</p></div>
+      </div>
+
+      <div class="gallery-item" data-category="cities" onclick="openLightbox(this)">
+        <div class="gallery-img-wrap"><img src="images/city-2.jpg" alt="City lights" loading="lazy"></div>
+        <div class="gallery-caption"><span class="gallery-category">Cities</span><p>City buildings and lights near the river at night</p></div>
+      </div>
+
+      <div class="gallery-item" data-category="mountains" onclick="openLightbox(this)">
+        <div class="gallery-img-wrap"><img src="images/hero-travel.jpg" alt="Lake at sunrise" loading="lazy"></div>
+        <div class="gallery-caption"><span class="gallery-category">Mountains</span><p>Quiet mountain lake in the morning with wooden dock</p></div>
+      </div>
+
+      <div class="gallery-item" data-category="nature" onclick="openLightbox(this)">
+        <div class="gallery-img-wrap"><img src="images/nature-1.jpg" alt="Forest trail" loading="lazy"></div>
+        <div class="gallery-caption"><span class="gallery-category">Nature</span><p>Sunlight coming through tall forest trees</p></div>
+      </div>
+
+      <div class="gallery-item" data-category="nature" onclick="openLightbox(this)">
+        <div class="gallery-img-wrap"><img src="images/nature-2.jpg" alt="Waterfall" loading="lazy"></div>
+        <div class="gallery-caption"><span class="gallery-category">Nature</span><p>Waterfall flowing over green rocks</p></div>
+      </div>
+
+      <div class="gallery-item" data-category="nature" onclick="openLightbox(this)">
+        <div class="gallery-img-wrap"><img src="images/nature-3.jpg" alt="Flower field" loading="lazy"></div>
+        <div class="gallery-caption"><span class="gallery-category">Nature</span><p>Green field with yellow and white wildflowers</p></div>
+      </div>
+    </div>
+
+    <div class="no-results" id="noResults">No photos found. Try another search word.</div>
+  </section>
+</main>
+
+<div class="lightbox" id="lightbox">
+  <div class="lightbox-content">
+    <img id="lightboxImg" src="" alt="">
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+    <div class="lightbox-buttons">
+      <button class="btn btn-secondary" onclick="prevPhoto()">Previous</button>
+      <button class="btn btn-secondary" onclick="nextPhoto()">Next</button>
+      <button class="btn" onclick="closeLightbox()">Close</button>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <p>Horizon Notes - BSDS Lab AICT Project | <a href="about.html">About & Credits</a></p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

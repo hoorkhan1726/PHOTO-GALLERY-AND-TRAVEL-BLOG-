@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Horizon Notes - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="container navbar">
+    <a href="index.html" class="site-title">Horizon Notes</a>
+    <button class="menu-toggle" onclick="toggleMenu()">Menu</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero" style="padding: 0;">
+    <img src="images/banner.jpg" alt="Travel banner">
+    <div class="hero-text">
+      <h1>Welcome to Horizon Notes</h1>
+      <p>This is our Lab AICT travel blog and photo gallery project. Here you can see travel photos and read short trip stories.</p>
+      <a href="gallery.html" class="btn">Open Gallery</a>
+      <a href="blog.html" class="btn btn-secondary">Read Blog</a>
+    </div>
+  </section>
+
+  <section class="container">
+    <h2 class="section-title">Featured Photos</h2>
+    <p class="section-intro">Some sample travel photos from our gallery page. Click the button below to see all 12 photos.</p>
+
+    <div class="featured-grid">
+      <div class="card">
+        <img src="images/mountain-1.jpg" alt="Mountain peaks" loading="lazy">
+        <div class="card-body"><h3>Mountains</h3><p>Snow on mountain peaks and green trees.</p></div>
+      </div>
+
+      <div class="card">
+        <img src="images/beach-1.jpg" alt="Beach waves" loading="lazy">
+        <div class="card-body"><h3>Beach</h3><p>Evening waves on a sandy beach.</p></div>
+      </div>
+
+      <div class="card">
+        <img src="images/city-1.jpg" alt="Old street" loading="lazy">
+        <div class="card-body"><h3>Old City</h3><p>Stone street with small shops and cafes.</p></div>
+      </div>
+
+      <div class="card">
+        <img src="images/nature-1.jpg" alt="Forest path" loading="lazy">
+        <div class="card-body"><h3>Forest</h3><p>Morning sunlight on a walking trail.</p></div>
+      </div>
+    </div>
+
+    <a href="gallery.html" class="btn">See All Photos</a>
+  </section>
+
+  <section class="container">
+    <div class="blog-preview">
+      <h2>Travel Blog</h2>
+      <p>In the blog page, we added a short road trip story, some easy travel tips for students, a destination table, and an audio clip.</p>
+      <p>We are still deciding our final travel places, so the sample text can be changed anytime.</p>
+      <a href="blog.html" class="btn">Go to Blog</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <p>Horizon Notes - BSDS Lab AICT Project | <a href="about.html">About & Credits</a></p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

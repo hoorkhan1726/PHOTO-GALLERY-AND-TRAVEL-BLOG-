@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Horizon Notes - Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="container navbar">
+    <a href="index.html" class="site-title">Horizon Notes</a>
+    <button class="menu-toggle" onclick="toggleMenu()">Menu</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="blog.html" class="active">Blog</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </div>
+</header>
+
+<main class="container">
+  <section>
+    <article class="blog-article">
+      <h1>A Short Trip to the Northern Valleys</h1>
+      <p class="blog-meta">Sample Blog Post - Lab AICT</p>
+
+      <p>Going on a short trip with friends after exams is a great way to relax. We started our drive early in the morning so we could avoid traffic. The weather was cool and the mountain roads looked very nice in the morning light.</p>
+
+      <figure>
+        <img src="images/mountain-2.jpg" alt="Mountain road" loading="lazy">
+        <figcaption>Morning view of the mountain road.</figcaption>
+      </figure>
+
+      <h2>Walking to the Waterfall</h2>
+      <p>After reaching the valley, we walked on a forest path for about 40 minutes. There were tall pine trees everywhere and we could hear water flowing nearby. At the end of the path, we saw a small waterfall and took some photos.</p>
+
+      <figure>
+        <img src="images/nature-2.jpg" alt="Waterfall" loading="lazy">
+        <figcaption>The waterfall we visited after the walk.</figcaption>
+      </figure>
+
+      <h2>Travel Tips for Students</h2>
+      <p>Here are some simple tips that help during a trip:</p>
+      <ul class="tips-list">
+        <li>Leave early in the morning to save time.</li>
+        <li>Keep a water bottle and some snacks in your bag.</li>
+        <li>Wear comfortable shoes for walking on trails.</li>
+        <li>Save offline maps on your phone before leaving.</li>
+        <li>Carry a light jacket because mountain weather gets cold quickly.</li>
+      </ul>
+
+      <h2>Sample Destination Table</h2>
+      <p>We have not finalized our exact destinations yet, so this table shows sample places that we can change later.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Place</th><th>Type</th><th>Best Time</th><th>Days</th><th>What to See</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Northern Valley (Sample)</td><td>Mountains</td><td>May to Sep</td><td>3 Days</td><td>Mountain roads, forests, lakes</td></tr>
+            <tr><td>Coastal Beach (Sample)</td><td>Beaches</td><td>Nov to Feb</td><td>2 Days</td><td>Sunset, sandy beach, boats</td></tr>
+            <tr><td>Old City (Sample)</td><td>Cities</td><td>Oct to Mar</td><td>2 Days</td><td>Old streets, markets, food</td></tr>
+            <tr><td>Forest Park (Sample)</td><td>Nature</td><td>Mar to May</td><td>1 Day</td><td>Walking trails and waterfall</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Trip Audio Clip</h2>
+      <div class="media-box">
+        <p>Play the short audio clip below:</p>
+        <audio controls>
+          <source src="videos/travel-ambience.wav" type="audio/wav">
+          Your browser does not support audio.
+        </audio>
+      </div>
+    </article>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <p>Horizon Notes - BSDS Lab AICT Project | <a href="about.html">About & Credits</a></p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
